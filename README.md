@@ -1,9 +1,8 @@
 # AI-NIDS: AI-Powered Network Intrusion Detection System
 
-[![CI](https://github.com/YOURUSERNAME/ai-nids/actions/workflows/ci.yml/badge.svg)](https://github.com/YOURUSERNAME/ai-nids/actions)
-![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg) · ![C++](https://img.shields.io/badge/C%2B%2B-17-blue) ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 
-**[Live demo (simulated traffic, static snapshot)](https://YOURUSERNAME.github.io/ai-nids/)** · [Web dashboard guide](docs/WEB_DASHBOARD.md) · [Windows guide](docs/WINDOWS.md) · [Testing report](docs/TESTING_REPORT.md)
+[Web dashboard guide](docs/WEB_DASHBOARD.md) · [Windows guide](docs/WINDOWS.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing report](docs/TESTING_REPORT.md) · [GitHub repository](https://github.com/Ronakthakur22/AI-Powered-Network-Intrusion-Detection-System)
 
 ![AI-NIDS web dashboard](docs/img/dashboard.png)
 
@@ -199,4 +198,6 @@ docs/           architecture, testing report, learning notebook, viva Q&A, prese
 
 Base project: *Cyber-Security Packet Sniffer & Protocol Analyzer*, DSA Design Lab, JIIT Noida (team members listed in the original report).
 AI-NIDS upgrade: C++ engine, Python ML/UI layers and documentation were written with AI assistance (Claude).
-Add your own name, your contribution and your institution's required AI-use disclosure here before you submit.
+**Author:** [Ronak Thakur](https://github.com/Ronakthakur22) · **Institution:** Jaypee Institute of Information Technology (JIIT), Noida.
+
+This project was developed with AI assistance (Claude). The implementation, test status, and limitations are documented above; review and understand the code before using or presenting it.
