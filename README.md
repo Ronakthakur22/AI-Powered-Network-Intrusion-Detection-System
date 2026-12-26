@@ -6,6 +6,10 @@
 
 ![AI-NIDS web dashboard](docs/img/dashboard.png)
 
+### Project dashboard screenshot
+
+![AI-NIDS dashboard screenshot from project update](https://media.licdn.com/dms/image/v2/D4D22AQHdOlkUhxR7Cw/feedshare-shrink_1280/B4DaKxdk17KEAI-/0/1798273650271?e=1799884800&v=beta&t=x4uODJz5t_6VM_zvcyAuj0JA2giQjTtEOHLShsezfIU)
+
 A terminal-based network intrusion detection system. A **C++ engine** captures real packets with
 libpcap, parses Ethernet/IPv4/TCP/UDP, tracks flows, and runs signature and behaviour rules.
 A **Python layer** adds machine learning (Random Forest and Isolation Forest), stores alerts in
