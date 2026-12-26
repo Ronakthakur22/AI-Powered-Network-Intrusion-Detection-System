@@ -1,0 +1,1 @@
+[{"id": 1, "started": 1798107148.7334213, "ended": 1798107149.0680835, "source": "demo.pcap", "mode": "replay", "model_source": "SIMULATED traffic (ainids.sim) - not real network data", "packets": 2431, "flows": 841, "alerts": 17, "dropped": 0, "live": false}]

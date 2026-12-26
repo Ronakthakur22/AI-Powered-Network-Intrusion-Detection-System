@@ -1,0 +1,5 @@
+# Custom signature rules, one per line:  ID|Name|severity|pattern
+# severity: low | medium | high.  Matching is case-insensitive; URL-encoding is decoded first.
+# Lines starting with # are ignored. Example (remove the leading # to enable it):
+#
+# CUS-001|Request for wp-admin on a site that has no WordPress|low|/wp-admin

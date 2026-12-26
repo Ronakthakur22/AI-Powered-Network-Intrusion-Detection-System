@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>AI-NIDS Dashboard</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="static">
+  <header class="top">
+    <div class="brand">
+      <img src="favicon.svg" alt="" width="28" height="28">
+      <div><h1>AI-NIDS</h1><p>AI-powered Network Intrusion Detection System</p></div>
+    </div>
+    <div class="controls">
+      <span id="status" class="pill pill-idle">connecting</span>
+      <label class="sel" id="run-wrap"><span>Run</span><select id="run" aria-label="Choose a monitoring run"></select></label>
+      <button id="pause" type="button" class="btn">Pause</button>
+      <button id="reload" type="button" class="btn">Refresh</button>
+    </div>
+  </header>
+
+  <div id="banners"></div>
+
+  <main id="app">
+    <section class="kpis" id="kpis" aria-label="Key numbers"></section>
+
+    <section class="grid">
+      <article class="card span2">
+        <h2>Activity over capture time</h2>
+        <div id="chart-flows" class="chart"></div>
+        <div id="chart-alerts" class="chart"></div>
+        <p class="legend"><i class="dot c-flows"></i>flows <i class="dot c-high"></i>high <i class="dot c-medium"></i>medium <i class="dot c-low"></i>low alerts</p>
+      </article>
+      <article class="card"><h2>Alerts by level</h2><div id="bars-severity"></div><h2 class="sub">Detected by</h2><div id="bars-source"></div></article>
+      <article class="card"><h2>Traffic protocols</h2><div id="bars-proto"></div><h2 class="sub">Flow verdicts (ML)</h2><div id="bars-verdict"></div></article>
+    </section>
+
+    <section class="card" aria-label="Alerts">
+      <div class="card-head">
+        <h2>Alerts</h2>
+        <div class="filters" id="sev-filters">
+          <button type="button" class="chip on" data-sev="all">All</button>
+          <button type="button" class="chip" data-sev="high">High</button>
+          <button type="button" class="chip" data-sev="medium">Medium</button>
+          <button type="button" class="chip" data-sev="low">Low</button>
+          <input id="search" type="search" placeholder="Search IP, rule, text..." aria-label="Search alerts" autocomplete="off">
+        </div>
+      </div>
+      <div class="table-wrap"><table id="alerts"><thead><tr>
+        <th>Level</th><th>Time</th><th>Detected by</th><th>Rule</th><th>From &rarr; To</th><th class="num">&times;</th><th>Detail</th>
+      </tr></thead><tbody></tbody></table></div>
+      <p class="hint" id="alerts-hint"></p>
+    </section>
+
+    <section class="grid">
+      <article class="card"><h2>Top alerting sources</h2><div id="top-sources"></div></article>
+      <article class="card"><h2>Most frequent rules</h2><div id="top-rules"></div></article>
+      <article class="card"><h2>Busiest senders</h2><div id="top-talkers"></div></article>
+    </section>
+
+    <section class="card" aria-label="Flows">
+      <div class="card-head"><h2>Flows <small>(strongest examples of each kind, attacks and anomalies first)</small></h2></div>
+      <div class="table-wrap"><table id="flows"><thead><tr>
+        <th>Verdict</th><th>Flow</th><th>Proto</th><th>ML label</th><th class="num">Attack p</th><th class="num">Packets</th><th class="num">Bytes</th><th class="num">Duration</th><th>Ended</th>
+      </tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <section class="card" aria-label="Models"><h2>Machine-learning models</h2><div id="models"></div></section>
+  </main>
+
+  <footer>
+    <p>Read-only view of the AI-NIDS database. An alert is a lead to investigate, not proof of an attack.
+    Signature rules cannot see encrypted traffic; flow-based ML can be wrong. See the README for limitations.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

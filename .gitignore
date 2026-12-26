@@ -1,0 +1,15 @@
+build/
+.venv/
+__pycache__/
+*.pyc
+data/nids.db*
+data/sim_*
+data/training.*
+models/*.joblib
+models/meta.json
+reports/*
+!reports/.gitkeep
+data/cicids/
+# prebuilt Windows binaries are published on the GitHub Releases page instead of being committed
+bin/*.exe
+bin/SHA256SUMS.txt

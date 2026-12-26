@@ -1,0 +1,19 @@
+# Keep line endings right on every OS (a CRLF Makefile breaks the build; a LF .bat can break on Windows).
+* text=auto
+*.pcap binary
+*.pcapng binary
+*.exe binary
+*.png binary
+*.joblib binary
+*.bat text eol=crlf
+Makefile text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.h text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.rules text eol=lf
